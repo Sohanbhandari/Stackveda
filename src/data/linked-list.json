@@ -1,0 +1,73 @@
+{
+  "id": "linked-list",
+  "name": "Linked List",
+  "type": "linked-list",
+  "complexity": "O(n)",
+  "description": "Like a chain of wisdom, each node knows its value and points specifically to its next neighbor.",
+  "pseudocode": [
+    "class Node:",
+    "  data = value",
+    "  next = None",
+    "LIST.INSERT(value):",
+    "  new_node = Node(value)",
+    "  new_node.next = head",
+    "  head = new_node"
+  ],
+  "steps": [
+    {
+      "id": 0,
+      "title": "The First Link",
+      "narration": "Imagine a single wise sage holding a piece of knowledge. He is the 'Head' of our chain.",
+      "pseudocodeLine": 1,
+      "complexity": "O(1)",
+      "visualState": {
+        "nodes": [
+          {"id": 0, "value": 10, "status": "active", "label": "head"}
+        ],
+        "pointers": []
+      }
+    },
+    {
+      "id": 1,
+      "title": "Adding a Neighbor",
+      "narration": "A second sage joins. To form a sequence, the first sage points his staff toward the newcomer, creating a link.",
+      "pseudocodeLine": 4,
+      "complexity": "O(1)",
+      "visualState": {
+        "nodes": [
+          {"id": 0, "value": 10, "status": "default", "label": "head"},
+          {"id": 1, "value": 20, "status": "active", "label": "tail"}
+        ],
+        "pointers": [
+          {"id": "p0", "from": 0, "to": 1}
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "title": "The Chain Grows",
+      "narration": "As each node finds its place, the sequence forms a chain that can grow as long as the path of knowledge requires.",
+      "pseudocodeLine": 6,
+      "complexity": "O(n)",
+      "visualState": {
+        "nodes": [
+          {"id": 0, "value": 10, "status": "default", "label": "head"},
+          {"id": 1, "value": 20, "status": "default"},
+          {"id": 2, "value": 30, "status": "active", "label": "tail"}
+        ],
+        "pointers": [
+          {"id": "p0", "from": 0, "to": 1},
+          {"id": "p1", "from": 1, "to": 2}
+        ]
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "text": "What does a Linked List node contain besides data?",
+      "options": ["An index", "A pointer to next node", "The total size", "A key"],
+      "correctAnswer": 1
+    }
+  ]
+}

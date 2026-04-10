@@ -1,0 +1,57 @@
+{
+  "id": "stack",
+  "name": "Stack Operations",
+  "type": "stack",
+  "complexity": "O(1)",
+  "description": "A Linear data structure that follows the LIFO (Last-In-First-Out) principle.",
+  "pseudocode": [
+    "PUSH(value): stack[top++] = value",
+    "POP(): return stack[--top]",
+    "PEEK(): return stack[top]"
+  ],
+  "steps": [
+    {
+      "id": 0,
+      "title": "An Empty Surface",
+      "narration": "A Stack follows the LIFO principle—like stacking plates in a kitchen. Currently, our surface is empty and waiting for the first item.",
+      "pseudocodeLine": 0,
+      "complexity": "O(1)",
+      "visualState": {
+        "nodes": []
+      }
+    },
+    {
+      "id": 1,
+      "title": "Pushing the First Plate",
+      "narration": "We place the first plate (10) on the stack. In the world of algorithms, we call this a PUSH operation.",
+      "pseudocodeLine": 0,
+      "complexity": "O(1)",
+      "visualState": {
+        "nodes": [
+          {"id": "node-10", "value": 10, "status": "active"}
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "title": "The Last Item Added",
+      "narration": "We add plate 20 to the top. Just like plates, the last item we add is always the first one we will remove later.",
+      "pseudocodeLine": 0,
+      "complexity": "O(1)",
+      "visualState": {
+        "nodes": [
+          {"id": "node-20", "value": 20, "status": "active"},
+          {"id": "node-10", "value": 10, "status": "default"}
+        ]
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "text": "Which principle does a Stack follow?",
+      "options": ["FIFO", "LIFO", "LILO", "Random"],
+      "correctAnswer": 1
+    }
+  ]
+}

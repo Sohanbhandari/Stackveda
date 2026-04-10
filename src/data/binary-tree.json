@@ -1,0 +1,68 @@
+{
+  "id": "binary-tree",
+  "name": "Binary Tree",
+  "type": "binary-tree",
+  "complexity": "O(n)",
+  "description": "Like the branches of a great banyan tree, data flows from root to leaves.",
+  "pseudocode": [
+    "def Traversal(node):",
+    "  if not node: return",
+    "  # PREORDER: visit node",
+    "  Traversal(node.left)",
+    "  # INORDER: visit node",
+    "  Traversal(node.right)",
+    "  # POSTORDER: visit node"
+  ],
+  "steps": [
+    {
+      "id": 0,
+      "title": "The Great Banyan Root",
+      "narration": "In the center of the forest stands the Root Node, the source of all branches. Every journey begins here.",
+      "pseudocodeLine": 1,
+      "complexity": "O(1)",
+      "visualState": {
+        "nodes": [
+          {"id": "root", "value": 50, "status": "active", "metadata": {"x": 0, "y": 0}, "label": "root"},
+          {"id": "left", "value": 30, "status": "default", "metadata": {"x": -2, "y": 1.5}},
+          {"id": "right", "value": 70, "status": "default", "metadata": {"x": 2, "y": 1.5}}
+        ]
+      }
+    },
+    {
+      "id": 1,
+      "title": "Preorder Hop: Root",
+      "narration": "Like a wise bird hopping from branch to branch, we visit the parent node first to understand the path ahead.",
+      "pseudocodeLine": 2,
+      "complexity": "O(1)",
+      "visualState": {
+        "nodes": [
+          {"id": "root", "value": 50, "status": "success", "metadata": {"x": 0, "y": 0}},
+          {"id": "left", "value": 30, "status": "active", "metadata": {"x": -2, "y": 1.5}, "label": "visiting"},
+          {"id": "right", "value": 70, "status": "default", "metadata": {"x": 2, "y": 1.5}}
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "title": "Descending the Branch",
+      "narration": "We move deeper into the leaves, following the left path to discover hidden knowledge.",
+      "pseudocodeLine": 3,
+      "complexity": "O(n)",
+      "visualState": {
+        "nodes": [
+          {"id": "root", "value": 50, "status": "success", "metadata": {"x": 0, "y": 0}},
+          {"id": "left", "value": 30, "status": "success", "metadata": {"x": -2, "y": 1.5}},
+          {"id": "right", "value": 70, "status": "active", "metadata": {"x": 2, "y": 1.5}, "label": "visiting"}
+        ]
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "text": "In a Binary Tree, what is the maximum number of children a node can have?",
+      "options": ["1", "2", "3", "Unlimited"],
+      "correctAnswer": 1
+    }
+  ]
+}

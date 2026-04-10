@@ -1,0 +1,92 @@
+{
+  "id": "binary-search",
+  "name": "Binary Search",
+  "type": "binary-search",
+  "complexity": "O(log n)",
+  "description": "Efficiently locate a target within a sorted domain by repeatedly bisecting the search space.",
+  "pseudocode": [
+    "while low <= high:",
+    "  mid = (low + high) // 2",
+    "  if target == arr[mid]: return mid",
+    "  elif target < arr[mid]:",
+    "    high = mid - 1",
+    "  else: low = mid + 1",
+    "return -1"
+  ],
+  "steps": [
+    {
+      "id": 0,
+      "title": "Initialization",
+      "narration": "Like a wise fox hunting for treasure, we start by looking at the entire forest. Our search space is large, but our strategy is clever.",
+      "pseudocodeLine": 0,
+      "complexity": "O(log n)",
+      "visualState": {
+        "nodes": [
+          {"id": 0, "value": 10, "status": "default", "label": "low"},
+          {"id": 1, "value": 14, "status": "default"},
+          {"id": 2, "value": 18, "status": "default"},
+          {"id": 3, "value": 23, "status": "default"},
+          {"id": 4, "value": 42, "status": "default"},
+          {"id": 5, "value": 55, "status": "default"},
+          {"id": 6, "value": 67, "status": "default"},
+          {"id": 7, "value": 89, "status": "default"},
+          {"id": 8, "value": 91, "status": "default", "label": "high"}
+        ]
+      }
+    },
+    {
+      "id": 1,
+      "title": "The Fox Asks a Question",
+      "narration": "The fox starts in the middle and asks: 'Is my target higher or lower?'. Each comparison eliminates half the remaining possibilities instantly.",
+      "pseudocodeLine": 1,
+      "complexity": "O(log n)",
+      "visualState": {
+        "nodes": [
+          {"id": 0, "value": 10, "status": "default", "label": "low"},
+          {"id": 1, "value": 14, "status": "default"},
+          {"id": 2, "value": 18, "status": "default"},
+          {"id": 3, "value": 23, "status": "default"},
+          {"id": 4, "value": 42, "status": "active", "label": "mid"},
+          {"id": 5, "value": 55, "status": "default"},
+          {"id": 6, "value": 67, "status": "default"},
+          {"id": 7, "value": 89, "status": "default"},
+          {"id": 8, "value": 91, "status": "default", "label": "high"}
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "title": "A Swift Journey",
+      "narration": "Instead of checking every element one by one, the Binary Search narrows down to the answer in just a few strategic steps—a swift, intelligent journey.",
+      "pseudocodeLine": 2,
+      "complexity": "O(log n)",
+      "visualState": {
+        "nodes": [
+          {"id": 0, "value": 10, "status": "hidden"},
+          {"id": 1, "value": 14, "status": "hidden"},
+          {"id": 2, "value": 18, "status": "hidden"},
+          {"id": 3, "value": 23, "status": "hidden"},
+          {"id": 4, "value": 42, "status": "success", "label": "found"},
+          {"id": 5, "value": 55, "status": "hidden"},
+          {"id": 6, "value": 67, "status": "hidden"},
+          {"id": 7, "value": 89, "status": "hidden"},
+          {"id": 8, "value": 91, "status": "hidden"}
+        ]
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "text": "What is the time complexity of Binary Search in the average case?",
+      "options": ["O(n)", "O(log n)", "O(n log n)", "O(1)"],
+      "correctAnswer": 1
+    },
+    {
+      "id": 2,
+      "text": "Binary Search requires the array to be:",
+      "options": ["Sorted", "Unsorted", "Circular", "Empty"],
+      "correctAnswer": 0
+    }
+  ]
+}
